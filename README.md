@@ -618,6 +618,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | ------- |
 | [0231-power-of-two](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
+| [0784-letter-case-permutation](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0784-letter-case-permutation) |
 ## Number Theory
 |  |
 | ------- |
@@ -638,6 +639,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0409-longest-palindrome) |
+| [0784-letter-case-permutation](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0784-letter-case-permutation) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Linked List
 |  |
@@ -707,6 +709,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0022-generate-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
+| [0784-letter-case-permutation](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0784-letter-case-permutation) |
 ## Bracket Sequences
 |  |
 | ------- |
