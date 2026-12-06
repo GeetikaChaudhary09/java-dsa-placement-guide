@@ -528,6 +528,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0904-fruit-into-baskets](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1480-running-sum-of-1d-array) |
@@ -690,6 +691,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
+| [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -701,6 +703,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0724-find-pivot-index](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
 | [1480-running-sum-of-1d-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1732-find-the-highest-altitude) |
@@ -728,6 +731,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | ------- |
 | [0054-spiral-matrix](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0867-transpose-matrix) |
+| [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 ## Backtracking
 |  |
 | ------- |
@@ -751,4 +755,8 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0523-continuous-subarray-sum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
