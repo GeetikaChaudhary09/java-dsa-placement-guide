@@ -537,6 +537,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [1732-find-the-highest-altitude](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1732-find-the-highest-altitude) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1991-find-the-middle-index-in-array) |
+| [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2270-number-of-ways-to-split-array) |
 | [2574-left-and-right-sum-differences](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2574-left-and-right-sum-differences) |
