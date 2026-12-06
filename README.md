@@ -527,6 +527,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1732-find-the-highest-altitude) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2574-left-and-right-sum-differences) |
@@ -688,6 +689,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0930-binary-subarrays-with-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
 | [1480-running-sum-of-1d-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2574-left-and-right-sum-differences) |
 ## Sliding Window
