@@ -514,6 +514,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0090-subsets-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0136-single-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0238-product-of-array-except-self) |
@@ -634,6 +635,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | ------- |
 | [0078-subsets](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
 | [0784-letter-case-permutation](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0784-letter-case-permutation) |
