@@ -10,12 +10,12 @@ class Solution {
         for(int i=0;i<n;i++){
             int left;
             if(i==0){
-                left = 0;
+                left=0;
             }
             else{
-                left = prefix[i-1];
+                left=prefix[i-1];
             }
-            int right = total - prefix[i];
+            int right = total-prefix[i];
             if(left==right){
                 return i;
             }
