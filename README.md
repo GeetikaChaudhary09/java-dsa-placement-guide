@@ -531,6 +531,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0974-subarray-sums-divisible-by-k](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1732-find-the-highest-altitude) |
@@ -611,6 +612,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0509-fibonacci-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0523-continuous-subarray-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Dynamic Programming
 |  |
