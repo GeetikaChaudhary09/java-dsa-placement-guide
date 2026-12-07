@@ -542,6 +542,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [2256-minimum-average-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2270-number-of-ways-to-split-array) |
 | [2574-left-and-right-sum-differences](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/2574-left-and-right-sum-differences) |
+| [3876-construct-uniform-parity-array-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -617,6 +618,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3876-construct-uniform-parity-array-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
