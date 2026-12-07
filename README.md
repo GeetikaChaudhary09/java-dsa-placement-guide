@@ -509,6 +509,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -701,6 +702,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
+| [0056-merge-intervals](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0056-merge-intervals) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
 | [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
@@ -776,4 +778,8 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0051-n-queens) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
