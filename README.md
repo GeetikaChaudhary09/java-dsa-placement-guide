@@ -507,6 +507,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0039-combination-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0078-subsets) |
@@ -744,6 +745,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0039-combination-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0090-subsets-ii) |
@@ -764,4 +766,8 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
