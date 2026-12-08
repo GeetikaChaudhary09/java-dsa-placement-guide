@@ -670,6 +670,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0013-roman-to-integer](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -808,4 +809,28 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
