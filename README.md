@@ -522,6 +522,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0200-number-of-islands](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0200-number-of-islands) |
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
 | [0303-range-sum-query-immutable](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0485-max-consecutive-ones) |
@@ -734,6 +735,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0713-subarray-product-less-than-k](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0904-fruit-into-baskets) |
@@ -780,6 +782,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
 | [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 ## Algorithm X
 |  |
@@ -793,4 +796,16 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0200-number-of-islands) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
