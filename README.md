@@ -431,6 +431,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0145-binary-tree-postorder-traversal) |
@@ -506,6 +507,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | ------- |
 | [0001-two-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0051-n-queens) |
@@ -630,6 +632,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -692,6 +695,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -835,4 +839,8 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
