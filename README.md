@@ -435,6 +435,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0094-binary-tree-inorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0145-binary-tree-postorder-traversal) |
+| [0224-basic-calculator](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0224-basic-calculator) |
 ## Tree
 |  |
 | ------- |
@@ -625,6 +626,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0009-palindrome-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0066-plus-one) |
+| [0224-basic-calculator](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0509-fibonacci-number) |
@@ -646,6 +648,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0002-add-two-numbers](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0509-fibonacci-number) |
@@ -681,6 +684,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0022-generate-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
+| [0224-basic-calculator](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0224-basic-calculator) |
 | [0290-word-pattern](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0409-longest-palindrome) |
