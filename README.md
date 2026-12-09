@@ -536,6 +536,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0867-transpose-matrix](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0867-transpose-matrix) |
 | [0904-fruit-into-baskets](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0930-binary-subarrays-with-sum) |
+| [0973-k-closest-points-to-origin](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0973-k-closest-points-to-origin) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
@@ -605,6 +606,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0973-k-closest-points-to-origin) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -627,6 +629,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0326-power-of-three](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0523-continuous-subarray-sum) |
+| [0973-k-closest-points-to-origin](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0973-k-closest-points-to-origin) |
 | [1248-count-number-of-nice-subarrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -722,6 +725,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
+| [0973-k-closest-points-to-origin](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0973-k-closest-points-to-origin) |
 | [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 ## Prefix Sum
 |  |
@@ -795,6 +799,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0973-k-closest-points-to-origin) |
 | [1094-car-pooling](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/1094-car-pooling) |
 ## Algorithm X
 |  |
@@ -860,4 +865,13 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
