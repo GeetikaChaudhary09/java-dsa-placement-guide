@@ -565,6 +565,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0290-word-pattern](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -687,6 +688,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0224-basic-calculator) |
 | [0290-word-pattern](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0290-word-pattern) |
+| [0387-first-unique-character-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -824,6 +826,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
+| [0387-first-unique-character-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0387-first-unique-character-in-a-string) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -868,6 +871,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0387-first-unique-character-in-a-string) |
 ## Quickselect
 |  |
 | ------- |
