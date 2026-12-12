@@ -692,6 +692,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0020-valid-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0224-basic-calculator) |
@@ -719,6 +720,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0019-remove-nth-node-from-end-of-list](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0167-two-sum-ii-input-array-is-sorted) |
