@@ -558,6 +558,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -685,6 +686,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0049-group-anagrams) |
@@ -765,6 +767,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0438-find-all-anagrams-in-a-string) |
