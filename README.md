@@ -431,6 +431,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0144-binary-tree-preorder-traversal) |
@@ -688,6 +689,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
@@ -804,6 +806,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0022-generate-parentheses) |
 ## Design
 |  |
