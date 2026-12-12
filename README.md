@@ -529,6 +529,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
@@ -568,6 +569,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0141-linked-list-cycle](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0141-linked-list-cycle) |
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
@@ -623,6 +625,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0700-search-in-a-binary-search-tree](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -636,6 +639,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0066-plus-one](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0066-plus-one) |
 | [0224-basic-calculator](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0523-continuous-subarray-sum) |
@@ -671,6 +675,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0090-subsets-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
 | [0784-letter-case-permutation](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0784-letter-case-permutation) |
 ## Number Theory
@@ -746,6 +751,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0056-merge-intervals](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
