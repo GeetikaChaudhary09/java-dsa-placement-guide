@@ -517,6 +517,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0066-plus-one](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -706,6 +707,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -726,6 +728,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | ------- |
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0088-merge-sorted-array) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
