@@ -562,6 +562,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0141-linked-list-cycle) |
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
@@ -687,6 +688,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0151-reverse-words-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0224-basic-calculator) |
+| [0242-valid-anagram](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
@@ -731,6 +733,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0047-permutations-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0389-find-the-difference) |
