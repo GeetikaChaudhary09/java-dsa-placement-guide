@@ -526,6 +526,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0136-single-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0200-number-of-islands) |
+| [0217-contains-duplicate](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0239-sliding-window-maximum) |
@@ -567,6 +568,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0141-linked-list-cycle) |
+| [0217-contains-duplicate](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0268-missing-number) |
@@ -750,6 +752,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0049-group-anagrams](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0347-top-k-frequent-elements) |
