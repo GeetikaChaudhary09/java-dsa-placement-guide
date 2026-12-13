@@ -539,6 +539,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0485-max-consecutive-ones](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0867-transpose-matrix) |
@@ -633,6 +634,7 @@ This repository is a pattern-wise question guide intended to help students prepa
 | [0349-intersection-of-two-arrays](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0349-intersection-of-two-arrays) |
 | [0700-search-in-a-binary-search-tree](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0704-binary-search](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/GeetikaChaudhary09/java-dsa-placement-guide/tree/master/0713-subarray-product-less-than-k) |
 ## Math
 |  |
